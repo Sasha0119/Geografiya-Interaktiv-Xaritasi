@@ -1,0 +1,6 @@
+{
+  "name": "Geografiya Interaktiv Xaritasi",
+  "description": "Uzbek tilidagi interaktiv dunyo xaritasi, qiziqarli geografik faktlar va viktorina o'yinlarining ta'limiy platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
